@@ -20,4 +20,25 @@ Wybierany jest ten stan, który po tylu ruchach ile wynosi głębokość, prowad
 ## Minimax z przycinaniem alfa beta
 Modyfikacja powyższego algorytmu Minimax z uwzględnieniem przycinania alfa beta, pozwalająca na znaczne przyspieszenie działania algorytmu przy zachowaniu tej samej skuteczności. Przycinanie pozwala uniknąć rozwijania wszystkich stanów, nie są rozwijane stany, które nie miałyby szansy zostać wybrane (nie prowadzą do najlepszego możliwego ruchu dla komputera).
  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/AB_pruning.svg/1212px-AB_pruning.svg.png)
+> źródło: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/AB_pruning.svg/1212px-AB_pruning.svg.png
 
+# Jak grać
+![Szachownica](https://image.ibb.co/erdLVd/szachownica.jpg)
+
+Użytkownik w celu wykonania ruchu, podaje 3 cyfry odpowiadające rzędowi i kolumnie w których znajduje się figura, którą chce poruszyć oraz identyfikator figury, zgodnie z mapowaniem: 1=pion, 2=skoczek, 3=goniec, 4=wieża, 5=hetman, 6=król
+oraz analogiczną sekwencję dla pozycji, w której chce umieścić figurę. 
+Dla przykładu:
+Aby poruszyć skoczkiem z pozycji (0,1) na pozycję (2,0), użytkownik powinien podać wartości:
+
+0 1 2
+
+2 0 2
+
+Następnie wykonywany jest ruch komputera, po którym wyświetlana jest zaktualizowana szachownica, a użytkownik może podać następny ruch.
+
+# Weryfikacja poprawności działania programu
+Celem weryfikacji poprawności działania programu, napisanych zostało 45 testów jednostkowych, walidujących różne możliwe scenariusze gry. 
+
+# Wnioski
+Po rozegraniu wielu emocjonujących partii szachów, stwierdzamy, że ciężko pokonać oponenta sterowanego przez komputer, a przycinanie alfa beta wpływa na zauważalne korzyści czasowe względem Minimaxa. 
