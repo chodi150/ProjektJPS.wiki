@@ -17,3 +17,7 @@ Podstawowym założeniem algorytmu Minimax dla problemu gry w szachy jest stworz
 Drzewo rozwijamy do zadanej głębokości, ze względu na bardzo dużą ilość możliwych stanów. Dla każdego z liści obliczamy wartość stanu, korzystając z funkcji opisanej powyżej. Zadaniem komputera jest maksymalizacja funkcji oceny stanu, a zadaniem gracza jej minimalizacja. Przy wybieraniu następnego ruchu, komputer naprzemiennie analizuje zarówno swoje możliwe ruchy oraz możliwe ruchy gracza, w taki sposób, że zakłada najlepszy swój ruch (maksymalizujący funkcję oceny stanu) i przewiduje że gracz również wykona swój najlepszy możliwy ruch (minimalizujący funkcję oceny stanu). 
 Wybierany jest ten stan, który po tylu ruchach ile wynosi głębokość, prowadzi do stanu o najwyższej wartości funkcji oceny stanu dla komputera. 
 
+## Minimax z przycinaniem alfa beta
+Modyfikacja powyższego algorytmu Minimax z uwzględnieniem przycinania alfa beta, pozwalająca na znaczne przyspieszenie działania algorytmu przy zachowaniu tej samej skuteczności. Przycinanie pozwala uniknąć rozwijania wszystkich stanów, nie są rozwijane stany, które nie miałyby szansy zostać wybrane (nie prowadzą do najlepszego możliwego ruchu dla komputera).
+ 
+
