@@ -26,19 +26,25 @@ Modyfikacja powyższego algorytmu Minimax z uwzględnieniem przycinania alfa bet
 # Jak grać
 ![Szachownica](https://image.ibb.co/erdLVd/szachownica.jpg)
 
-Użytkownik w celu wykonania ruchu, podaje 3 cyfry odpowiadające rzędowi i kolumnie w których znajduje się figura, którą chce poruszyć oraz identyfikator figury, zgodnie z mapowaniem: 1=pion, 2=skoczek, 3=goniec, 4=wieża, 5=hetman, 6=król
-oraz analogiczną sekwencję dla pozycji, w której chce umieścić figurę. 
+Użytkownik w celu wykonania ruchu, podaje 2 cyfry odpowiadające rzędowi i kolumnie w których znajduje się figura, którą chce poruszyć oraz analogiczną sekwencję dla pozycji, w której chce umieścić figurę. 
 Dla przykładu:
 Aby poruszyć skoczkiem z pozycji (0,1) na pozycję (2,0), użytkownik powinien podać wartości:
 
-0 1 2
+Enter row of your figure to move
+0
+Enter column of your figure to move
+1
+Enter row where you want to move
+2
+Enter column where you want to move
+0
 
-2 0 2
+Każdy wpisywany przez gracza ruch jest walidowany, tj. sprawdzane jest czy gracz posiada jakąkolwiek figurę na podanej pozycji oraz czy podany przez niego ruch jest możliwy dla tej figury.
 
 Następnie wykonywany jest ruch komputera, po którym wyświetlana jest zaktualizowana szachownica, a użytkownik może podać następny ruch.
 
 # Weryfikacja poprawności działania programu
-Celem weryfikacji poprawności działania programu, napisanych zostało 45 testów jednostkowych, walidujących różne możliwe scenariusze gry. 
+Celem weryfikacji poprawności działania programu, napisane zostały 42 testy jednostkowe, walidujące różne możliwe scenariusze gry. 
 
 # Wnioski
-Po rozegraniu wielu emocjonujących partii szachów, stwierdzamy, że ciężko pokonać oponenta sterowanego przez komputer, a przycinanie alfa beta wpływa na zauważalne korzyści czasowe względem Minimaxa. 
+Po rozegraniu wielu partii szachów, stwierdzamy, że ciężko pokonać oponenta sterowanego przez komputer, a przycinanie alfa beta wpływa na zauważalne korzyści czasowe względem Minimaxa. 
