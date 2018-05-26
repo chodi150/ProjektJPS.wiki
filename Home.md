@@ -26,6 +26,8 @@ Modyfikacja powyższego algorytmu Minimax z uwzględnieniem przycinania alfa bet
 # Jak grać
 ![Szachownica](https://image.ibb.co/erdLVd/szachownica.jpg)
 
+Figury gracza znajdują się u góry szachownicy.
+
 Użytkownik w celu wykonania ruchu, podaje 2 cyfry odpowiadające rzędowi i kolumnie w których znajduje się figura, którą chce poruszyć oraz analogiczną sekwencję dla pozycji, w której chce umieścić figurę. 
 Dla przykładu:
 Aby poruszyć skoczkiem z pozycji (0,1) na pozycję (2,0), użytkownik powinien podać wartości:
